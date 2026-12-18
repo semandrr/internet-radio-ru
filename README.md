@@ -10,13 +10,13 @@
 
 Рекомендуется использовать [`streams_all.m3u`](https://raw.githubusercontent.com/semandrr/internet-radio-rus/refs/heads/main/streams_all.m3u), однако при необходимости можно использовать и другие M3U файлы:
 
-- [streams_fm.m3u](https://raw.githubusercontent.com/semandrr/internet-radio-rus/refs/heads/main/streams_fm.m3u) - только те радиостанции, у которых существует как минимум 3 FM-частоты в разных городах.
+- [`streams_fm.m3u`](https://raw.githubusercontent.com/semandrr/internet-radio-rus/refs/heads/main/streams_fm.m3u) - только те радиостанции, у которых существует как минимум 3 FM-частоты в разных городах.
 
-- [streams_independent.m3u](https://raw.githubusercontent.com/semandrr/internet-radio-rus/refs/heads/main/streams_independent.m3u) - только те радиостанции, которые вещают только в Интернете, либо имеют меньше известных трёх FM-частот в разных городах (как правило - это радио, вещающие только в единственном городе либо просто независимые от тех или иных энтузиастов, но при этом достаточно популярные чтобы иметь место в плейлисте).
+- [`streams_independent.m3u`](https://raw.githubusercontent.com/semandrr/internet-radio-rus/refs/heads/main/streams_independent.m3u) - только те радиостанции, которые вещают только в Интернете, либо имеют меньше известных трёх FM-частот в разных городах (как правило - это радио, вещающие только в единственном городе либо просто независимые от тех или иных энтузиастов, но при этом достаточно популярные чтобы иметь место в плейлисте).
 
 ## Хотите добавить вашу любимую радиостанцию/исправить битую ссылку?
 
-Просто отправьте [pull request](https://github.com/semandrr/internet-radio-rus/pulls) со всеми необходимыми правками в файле [stations.json](https://github.com/semandrr/internet-radio-rus/blob/main/stations.json). M3U-файлы **никогда** напрямую не редактируются - за это ответственнен Bash-скрипт [update.sh](https://github.com/semandrr/internet-radio-rus/blob/main/update.sh).
+Просто отправьте [pull request](https://github.com/semandrr/internet-radio-rus/pulls) со всеми необходимыми правками в файле [stations.json](https://github.com/semandrr/internet-radio-rus/blob/main/stations.json). M3U-файлы **никогда** напрямую не редактируются - за это ответственнен Bash-скрипт [`update.sh`](https://github.com/semandrr/internet-radio-rus/blob/main/update.sh).
 
 Если вы никогда не работали с Git и интерфейсом GitHub, то можно также создать [запрос (issue)](https://github.com/semandrr/internet-radio-rus/issues).
 
