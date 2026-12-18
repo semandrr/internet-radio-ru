@@ -73,9 +73,9 @@ while IFS=$'\t' read -r name url station_type; do [[ -n "$name" ]] || continue
 	if [[ "$available" == yes ]]; then
 		printf '#EXTINF:0,%s\n%s\n' "$name" "$url" >> "$tmp_dir/streams_all.m3u"
 		if [[ "$station_type" == "fm" ]]; then
-			printf '#EXTINF:0,%s\n%s\n' "$name" "$url" >> "$tmp_dir/streams_fm.m3u"
+			printf '#EXTINF:-1,%s\n%s\n' "$name" "$url" >> "$tmp_dir/streams_fm.m3u"
 		else
-			printf '#EXTINF:0,%s\n%s\n' "$name" "$url" >> "$tmp_dir/streams_independent.m3u"
+			printf '#EXTINF:-1,%s\n%s\n' "$name" "$url" >> "$tmp_dir/streams_independent.m3u"
 		fi
 		printf 'Available: %s\n' "$name"
 	else
