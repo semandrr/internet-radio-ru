@@ -1,0 +1,194 @@
+[
+	{
+		"name": "Радио России",
+		"url": "https://icecast-vgtrk.cdnvideo.ru/rrzonam_mp3_128kbps",
+		"type": "fm",
+		"website": "https://smotrim.ru/radiorus"
+	},
+	{
+		"name": "Вести FM",
+		"url": "https://icecast-vgtrk.cdnvideo.ru/vestifm_mp3_128kbps",
+		"type": "fm",
+		"website": "https://smotrim.ru/channel/199"
+	},
+	{
+		"name": "Радио Маяк",
+		"url": "https://icecast-vgtrk.cdnvideo.ru/mayakfm_mp3_128kbps",
+		"type": "fm",
+		"website": "https://icecast-vgtrk.cdnvideo.ru/mayakfm_mp3_128kbps"
+	},
+	{
+		"name": "Радио Искатель",
+		"url": "https://iskatel.hostingradio.ru:8015/iskatel-128.mp3",
+		"type": "fm",
+		"website": "https://radioiskatel.ru"
+	},
+	{
+		"name": "Радио Энерджи (NRJ)",
+		"url": "https://retro.hostingradio.ru:8043/retro256.mp3",
+		"type": "fm",
+		"website": "https://retrofm.ru"
+	},
+	{
+		"name": "Европа Плюс (Europa Plus)",
+		"url": "https://ep256.hostingradio.ru:8052/europaplus256.mp3",
+		"type": "fm",
+		"website": "https://europaplus.ru"
+	},
+	{
+		"name": "DFM",
+		"url": "https://dfm.hostingradio.ru/dfm96.aacp",
+		"type": "fm",
+		"website": "https://dfm.ru"
+	},
+	{
+		"name": "Новое Радио",
+		"url": "https://icecast-newradio.cdnvideo.ru/newradio3",
+		"type": "fm",
+		"website": "https://newradio.ru"
+	},
+	{
+		"name": "Радио Мир",
+		"url": "https://icecast-mirtv.cdnvideo.ru/radio_mir_256",
+		"type": "fm",
+		"website": "https://radiomir.fm"
+	},
+	{
+		"name": "Дорожное радио",
+		"url": "https://dorognoe.hostingradio.ru/dorognoe_acc",
+		"type": "fm",
+		"website": "https://dorognoe.ru"
+	},
+	{
+		"name": "Радио Ваня",
+		"url": "https://icecast-radiovanya.cdnvideo.ru/radiovanya",
+		"type": "fm",
+		"website": "https://radiovanya.ru"
+	},
+	{
+		"name": "Маруся FM",
+		"url": "https://radio-holding.ru:9433/marusya_default",
+		"type": "fm",
+		"website": "https://marusfm.ru"
+	},
+	{
+		"name": "Русское радио",
+		"url": "https://rusradio.hostingradio.ru/rusradio96.aacp",
+		"type": "fm",
+		"website": "https://rusradio.ru"
+	},
+	{
+		"name": "Авторадио",
+		"url": "https://srv21.gpmradio.ru:8443/stream/air/aac/64/100",
+		"type": "fm",
+		"website": "https://avtoradio.ru"
+	},
+	{
+		"name": "Хорошее радио",
+		"url": "https://hr.amgradio.ru/Horoshee",
+		"type": "independent",
+		"website": "https://horoshee-radio.ru"
+	},
+	{
+		"name": "Зайцев FM (Pop)",
+		"url": "https://abs.zaycev.fm/pop256k",
+		"type": "independent",
+		"website": "https://zaycev.fm"
+	},
+	{
+		"name": "Зайцев FM (Disco)",
+		"url": "https://abs.zaycev.fm/disco256k",
+		"type": "independent",
+		"website": "https://zaycev.fm"
+	},
+	{
+		"name": "Зайцев FM (Club)",
+		"url": "https://abs.zaycev.fm/club256k",
+		"type": "independent",
+		"website": "https://zaycev.fm"
+	},
+	{
+		"name": "Зайцев FM (NewRock)",
+		"url": "https://abs.zaycev.fm/rock256k",
+		"type": "independent",
+		"website": "https://zaycev.fm"
+	},
+	{
+		"name": "Зайцев FM (RnB)",
+		"url": "https://abs.zaycev.fm/rnb256k",
+		"type": "independent",
+		"website": "https://zaycev.fm"
+	},
+	{
+		"name": "Зайцев FM (Шансон)",
+		"url": "https://abs.zaycev.fm/shanson256k",
+		"type": "independent",
+		"website": "https://zaycev.fm"
+	},
+	{
+		"name": "Зайцев FM (Rus)",
+		"url": "https://abs.zaycev.fm/rus256k",
+		"type": "independent",
+		"website": "https://zaycev.fm"
+	},
+	{
+		"name": "Зайцев FM (Relax)",
+		"url": "https://abs.zaycev.fm/relax256k",
+		"type": "independent",
+		"website": "https://zaycev.fm"
+	},
+	{
+		"name": "Зайцев FM (Зайчата)",
+		"url": "https://abs.zaycev.fm/zaychata256k",
+		"type": "independent",
+		"website": "https://zaycev.fm"
+	},
+	{
+		"name": "Зайцев FM (K-Pop)",
+		"url": "https://abs.zaycev.fm/kpop256k",
+		"type": "independent",
+		"website": "https://zaycev.fm"
+	},
+	{
+		"name": "Зайцев FM (Rap)",
+		"url": "https://abs.zaycev.fm/rap256k",
+		"type": "independent",
+		"website": "https://zaycev.fm"
+	},
+	{
+		"name": "Зайцев FM (Metal)",
+		"url": "https://abs.zaycev.fm/metal256k",
+		"type": "independent",
+		"website": "https://zaycev.fm"
+	},
+	{
+		"name": "Зайцев FM (Bass)",
+		"url": "https://abs.zaycev.fm/bass256k",
+		"type": "independent",
+		"website": "https://zaycev.fm"
+	},
+	{
+		"name": "Зайцев FM (Love)",
+		"url": "https://abs.zaycev.fm/love256k",
+		"type": "independent",
+		"website": "https://zaycev.fm"
+	},
+	{
+		"name": "Зайцев FM (RuRock)",
+		"url": "https://abs.zaycev.fm/rurock256k",
+		"type": "independent",
+		"website": "https://zaycev.fm"
+	},
+	{
+		"name": "Зайцев FM (Folk)",
+		"url": "https://abs.zaycev.fm/folk256k",
+		"type": "independent",
+		"website": "https://zaycev.fm"
+	},
+	{
+		"name": "Зайцев FM (Classic)",
+		"url": "https://abs.zaycev.fm/classic256k",
+		"type": "independent",
+		"website": "https://zaycev.fm"
+	}
+]
