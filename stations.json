@@ -31,7 +31,7 @@
 	},
 	{
 		"name": "Радио Энерджи (NRJ)",
-		"url": "https://pub0102.101.ru:8443/stream/air/mp3/256/99",
+		"url": "https://hls-01-gpm.hostingradio.ru/energyfm7/128/playlist.m3u8",
 		"type": "fm",
 		"website": "https://retrofm.ru"
 	},
@@ -85,7 +85,7 @@
 	},
 	{
 		"name": "Авторадио",
-		"url": "https://srv21.gpmradio.ru:8443/stream/air/aac/64/100",
+		"url": "https://hls-01-gpm.hostingradio.ru/avtoradio7/128/playlist.m3u8",
 		"type": "fm",
 		"website": "https://avtoradio.ru"
 	},
