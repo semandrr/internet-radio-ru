@@ -114,6 +114,18 @@
 		"website": "https://radio7.ru"
 	},
 	{
+		"name": "Радио Дача",
+		"url": "http://microit.n340.com:9000/VgMv0WV17ZVx1uuo_12_dacha_128_reg_1093",
+		"type": "fm",
+		"website": "https://radiodacha.ru"
+	},
+	{
+		"name": "Love Radio",
+		"url": "http://microit.n340.com:9000/VgMv0WV17ZVx1uuo_12_love_64_reg_44",
+		"type": "fm",
+		"website": "https://loveradio.ru"
+	},
+	{
 		"name": "Хорошее радио",
 		"url": "https://hr.amgradio.ru/Horoshee",
 		"type": "independent",
