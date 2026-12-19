@@ -9,6 +9,8 @@ https://icecast-vgtrk.cdnvideo.ru/mayakfm_mp3_128kbps
 https://iskatel.hostingradio.ru:8015/iskatel-128.mp3
 #EXTINF:-1,Ретро FM
 https://retro.hostingradio.ru:8043/retro256.mp3
+#EXTINF:-1,Радио Энерджи (NRJ)
+https://hls-01-gpm.hostingradio.ru/energyfm7/128/playlist.m3u8
 #EXTINF:-1,Европа Плюс (Europa Plus)
 https://ep256.hostingradio.ru:8052/europaplus256.mp3
 #EXTINF:-1,DFM
@@ -25,8 +27,22 @@ https://icecast-radiovanya.cdnvideo.ru/radiovanya
 https://radio-holding.ru:9433/marusya_default
 #EXTINF:-1,Русское радио
 https://rusradio.hostingradio.ru/rusradio96.aacp
+#EXTINF:-1,Авторадио
+https://hls-01-gpm.hostingradio.ru/avtoradio7/128/playlist.m3u8
 #EXTINF:-1,Хорошее радио
 https://hr.amgradio.ru/Horoshee
+#EXTINF:-1,Детское радио
+https://hls-01-gpm.hostingradio.ru/detifm495/128/playlist.m3u8
+#EXTINF:-1,Радио Дача
+https://stream2.n340.com/12_dacha_64_reg_315?type=aac&UID=7FA28597B211A42504616C3101AD9315
+#EXTINF:-1,Love Radio
+https://stream2.n340.com/12_love_64_reg_44?type=aac&UID=7FA28597B211A42504616C3101AD9315
+#EXTINF:-1,Юмор FM
+https://hls-01-gpm.hostingradio.ru/humorfm7/128/playlist.m3u8
+#EXTINF:-1,Радио Шансон
+https://hls-01-chanson.hostingradio.ru/chanson/112/playlist.m3u8
+#EXTINF:-1,Радио 7 на семи холмах
+https://hls-01-radio7.emgsound.ru/13/112/playlist.m3u8
 #EXTINF:-1,Зайцев FM (Pop)
 https://abs.zaycev.fm/pop256k
 #EXTINF:-1,Зайцев FM (Disco)
