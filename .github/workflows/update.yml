@@ -36,5 +36,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -- streams_all.m3u streams_fm.m3u streams_independent.m3u
-          git commit -m "Update radio playlists"
+          git commit -m "chore: update radio playlists"
           git push
