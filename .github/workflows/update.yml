@@ -3,6 +3,11 @@ name: Update radio playlists
 on:
   schedule:
     - cron: "0 */3 * * *"
+  push:
+    branches:
+      - main
+    paths:
+      - 'stations.json'
   workflow_dispatch:
 
 permissions:
