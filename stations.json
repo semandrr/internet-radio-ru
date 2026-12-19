@@ -232,5 +232,11 @@
 		"url": "https://abs.zaycev.fm/classic256k",
 		"type": "independent",
 		"website": "https://zaycev.fm"
+	},
+	{
+		"name": "Радио Канск",
+		"url": "https://azura-cast.radiokansk.ru/public/radiokansk/playlist.m3u",
+		"type": "independent",
+		"website": "https://radiokansk.ru"
 	}
 ]
