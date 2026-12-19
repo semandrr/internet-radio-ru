@@ -1,7 +1,5 @@
 # internet-radio-ru (IRR) [![Update radio playlists](https://github.com/semandrr/internet-radio-ru/actions/workflows/update.yml/badge.svg)](https://github.com/semandrr/internet-radio-ru/actions/workflows/update.yml)
 
-[English](README_en.md)
-
 Списки Интернет-радио станций в виде M3U плейлистов, вещающих в городах России и тех, которые не имеют известных FM-частот.
 
 Проверка на битые ссылки происходит автоматически каждые 3 часа.
