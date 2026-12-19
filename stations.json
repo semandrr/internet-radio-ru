@@ -102,18 +102,6 @@
 		"website": "https://deti.fm"
 	},
 	{
-		"name": "Радио Дача",
-		"url": "https://stream2.n340.com/12_dacha_64_reg_315?type=aac&UID=7FA28597B211A42504616C3101AD9315",
-		"type": "fm",
-		"website": "https://radiodacha.ru"
-	},
-	{
-		"name": "Love Radio",
-		"url": "https://stream2.n340.com/12_love_64_reg_44?type=aac&UID=7FA28597B211A42504616C3101AD9315",
-		"type": "fm",
-		"website": "https://loveradio.ru"
-	},
-	{
 		"name": "Юмор FM",
 		"url": "https://hls-01-gpm.hostingradio.ru/humorfm7/128/playlist.m3u8",
 		"type": "fm",
