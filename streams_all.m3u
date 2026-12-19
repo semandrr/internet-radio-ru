@@ -1,63 +1,61 @@
 #EXTM3U
-#EXTINF:0,Радио России
-https://icecast-vgtrk.cdnvideo.ru/rrzonam_mp3_128kbps
-#EXTINF:0,Вести FM
+#EXTINF:-1,Вести FM
 https://icecast-vgtrk.cdnvideo.ru/vestifm_mp3_128kbps
-#EXTINF:0,Радио Маяк
+#EXTINF:-1,Радио Маяк
 https://icecast-vgtrk.cdnvideo.ru/mayakfm_mp3_128kbps
-#EXTINF:0,Радио Искатель
+#EXTINF:-1,Радио Искатель
 https://iskatel.hostingradio.ru:8015/iskatel-128.mp3
-#EXTINF:0,Ретро FM
+#EXTINF:-1,Ретро FM
 https://retro.hostingradio.ru:8043/retro256.mp3
-#EXTINF:0,Европа Плюс (Europa Plus)
+#EXTINF:-1,Европа Плюс (Europa Plus)
 https://ep256.hostingradio.ru:8052/europaplus256.mp3
-#EXTINF:0,DFM
+#EXTINF:-1,DFM
 https://dfm.hostingradio.ru/dfm96.aacp
-#EXTINF:0,Новое Радио
+#EXTINF:-1,Новое Радио
 https://icecast-newradio.cdnvideo.ru/newradio3
-#EXTINF:0,Радио Мир
+#EXTINF:-1,Радио Мир
 https://icecast-mirtv.cdnvideo.ru/radio_mir_256
-#EXTINF:0,Дорожное радио
+#EXTINF:-1,Дорожное радио
 https://dorognoe.hostingradio.ru/dorognoe_acc
-#EXTINF:0,Радио Ваня
+#EXTINF:-1,Радио Ваня
 https://icecast-radiovanya.cdnvideo.ru/radiovanya
-#EXTINF:0,Маруся FM
+#EXTINF:-1,Маруся FM
 https://radio-holding.ru:9433/marusya_default
-#EXTINF:0,Русское радио
+#EXTINF:-1,Русское радио
 https://rusradio.hostingradio.ru/rusradio96.aacp
-#EXTINF:0,Хорошее радио
+#EXTINF:-1,Хорошее радио
 https://hr.amgradio.ru/Horoshee
-#EXTINF:0,Зайцев FM (Pop)
+#EXTINF:-1,Зайцев FM (Pop)
 https://abs.zaycev.fm/pop256k
-#EXTINF:0,Зайцев FM (Disco)
+#EXTINF:-1,Зайцев FM (Disco)
 https://abs.zaycev.fm/disco256k
-#EXTINF:0,Зайцев FM (Club)
+#EXTINF:-1,Зайцев FM (Club)
 https://abs.zaycev.fm/club256k
-#EXTINF:0,Зайцев FM (NewRock)
+#EXTINF:-1,Зайцев FM (NewRock)
 https://abs.zaycev.fm/rock256k
-#EXTINF:0,Зайцев FM (RnB)
+#EXTINF:-1,Зайцев FM (RnB)
 https://abs.zaycev.fm/rnb256k
-#EXTINF:0,Зайцев FM (Шансон)
+#EXTINF:-1,Зайцев FM (Шансон)
 https://abs.zaycev.fm/shanson256k
-#EXTINF:0,Зайцев FM (Rus)
+#EXTINF:-1,Зайцев FM (Rus)
 https://abs.zaycev.fm/rus256k
-#EXTINF:0,Зайцев FM (Relax)
+#EXTINF:-1,Зайцев FM (Relax)
 https://abs.zaycev.fm/relax256k
-#EXTINF:0,Зайцев FM (Зайчата)
+#EXTINF:-1,Зайцев FM (Зайчата)
 https://abs.zaycev.fm/zaychata256k
-#EXTINF:0,Зайцев FM (K-Pop)
+#EXTINF:-1,Зайцев FM (K-Pop)
 https://abs.zaycev.fm/kpop256k
-#EXTINF:0,Зайцев FM (Rap)
+#EXTINF:-1,Зайцев FM (Rap)
 https://abs.zaycev.fm/rap256k
-#EXTINF:0,Зайцев FM (Metal)
+#EXTINF:-1,Зайцев FM (Metal)
 https://abs.zaycev.fm/metal256k
-#EXTINF:0,Зайцев FM (Bass)
+#EXTINF:-1,Зайцев FM (Bass)
 https://abs.zaycev.fm/bass256k
-#EXTINF:0,Зайцев FM (Love)
+#EXTINF:-1,Зайцев FM (Love)
 https://abs.zaycev.fm/love256k
-#EXTINF:0,Зайцев FM (RuRock)
+#EXTINF:-1,Зайцев FM (RuRock)
 https://abs.zaycev.fm/rurock256k
-#EXTINF:0,Зайцев FM (Folk)
+#EXTINF:-1,Зайцев FM (Folk)
 https://abs.zaycev.fm/folk256k
-#EXTINF:0,Зайцев FM (Classic)
+#EXTINF:-1,Зайцев FM (Classic)
 https://abs.zaycev.fm/classic256k
