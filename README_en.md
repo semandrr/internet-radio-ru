@@ -38,4 +38,4 @@ This repository doesn't contain any audio-files - it contains links to internet 
 
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](LICENSE)
 
-All playlists (except stream links - they are owned by their copyright holders) and scripts are granted into the public domain. You have the right to do everything you want with the repository contents and also include these playlists or scripts into proprietary software.
+All playlists (except stream links - they are owned by their copyright holders) and scripts are granted into the public domain. You have the right to do everything you want with the repository contents and also include these playlists and/or scripts into proprietary software.
