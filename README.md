@@ -18,7 +18,7 @@
 
 ## Хотите добавить вашу любимую радиостанцию/исправить битую ссылку?
 
-Просто отправьте [pull request](https://github.com/semandrr/internet-radio-ru/pulls) со всеми необходимыми правками в файле [`stations.json`](https://github.com/semandrr/internet-radio-ru/blob/main/stations.json). M3U-файлы **никогда** напрямую не редактируются - за это ответственнен Bash-скрипт [`update.sh`](https://github.com/semandrr/internet-radio-ru/blob/main/update.sh), запускаемый автоматически каждые 3 часа через [GitHub Actions](https://github.com/semandrr/internet-radio-ru/blob/main/.github/workflows/update.yml).
+Просто отправьте [pull request](https://github.com/semandrr/internet-radio-ru/pulls) со всеми необходимыми правками в файле [`stations.json`](stations.json). M3U-файлы **никогда** напрямую не редактируются - за это ответственнен Bash-скрипт [`update.sh`](update.sh), запускаемый автоматически каждые 3 часа через [GitHub Actions](.github/workflows/update.yml).
 
 Если вы никогда не работали с Git и интерфейсом GitHub, то можно также создать [запрос (issue)](https://github.com/semandrr/internet-radio-ru/issues) с названием радиостанции, её описанием и с ссылкой на сам поток.
 

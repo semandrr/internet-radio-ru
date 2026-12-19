@@ -16,7 +16,7 @@ It's recommended to use [`streams_all.m3u`](https://raw.githubusercontent.com/se
 
 ## Do you want to add your favourite radio-station/fix dead link?
 
-Simply send a [pull request](https://github.com/semandrr/internet-radio-ru/pulls) with needed edits in [`stations.json`](https://github.com/semandrr/internet-radio-ru/blob/main/stations.json) file. M3U-files should **never** be edited directly - [`update.sh`](https://github.com/semandrr/internet-radio-ru/blob/main/update.sh) Bash-script is responsible for that and it launches automatically every 3 hours by [GitHub Actions](https://github.com/semandrr/internet-radio-ru/blob/main/.github/workflows/update.yml).
+Simply send a [pull request](https://github.com/semandrr/internet-radio-ru/pulls) with needed edits in [`stations.json`](stations.json) file. M3U-files should **never** be edited directly - [`update.sh`](update.sh) Bash-script is responsible for that and it launches automatically every 3 hours by [GitHub Actions](.github/workflows/update.yml).
 
 If you've never used Git and GitHub interface, you can also create an [issue](https://github.com/semandrr/internet-radio-ru/issues) with radio-station name, description and its stream link.
 
