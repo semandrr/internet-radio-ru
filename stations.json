@@ -96,6 +96,42 @@
 		"website": "https://horoshee-radio.ru"
 	},
 	{
+		"name": "Детское радио",
+		"url": "https://hls-01-gpm.hostingradio.ru/detifm495/128/playlist.m3u8",
+		"type": "fm",
+		"website": "https://deti.fm"
+	},
+	{
+		"name": "Радио Дача",
+		"url": "https://stream2.n340.com/12_dacha_64_reg_315?type=aac&UID=7FA28597B211A42504616C3101AD9315",
+		"type": "fm",
+		"website": "https://radiodacha.ru"
+	},
+	{
+		"name": "Love Radio",
+		"url": "https://stream2.n340.com/12_love_64_reg_44?type=aac&UID=7FA28597B211A42504616C3101AD9315",
+		"type": "fm",
+		"website": "https://loveradio.ru"
+	},
+	{
+		"name": "Юмор FM",
+		"url": "https://hls-01-gpm.hostingradio.ru/humorfm7/128/playlist.m3u8",
+		"type": "fm",
+		"website": "https://veseloeradio.ru"
+	},
+	{
+		"name": "Радио Шансон",
+		"url": "https://hls-01-chanson.hostingradio.ru/chanson/112/playlist.m3u8",
+		"type": "fm",
+		"website": "https://radioshanson.ru"
+	},
+	{
+		"name": "Радио 7 на семи холмах",
+		"url": "https://hls-01-radio7.emgsound.ru/13/112/playlist.m3u8",
+		"type": "fm",
+		"website": "https://radio7.ru"
+	},
+	{
 		"name": "Зайцев FM (Pop)",
 		"url": "https://abs.zaycev.fm/pop256k",
 		"type": "independent",
