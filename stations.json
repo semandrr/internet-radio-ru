@@ -90,12 +90,6 @@
 		"website": "https://avtoradio.ru"
 	},
 	{
-		"name": "Хорошее радио",
-		"url": "https://hr.amgradio.ru/Horoshee",
-		"type": "independent",
-		"website": "https://horoshee-radio.ru"
-	},
-	{
 		"name": "Детское радио",
 		"url": "https://hls-01-gpm.hostingradio.ru/detifm495/128/playlist.m3u8",
 		"type": "fm",
@@ -118,6 +112,12 @@
 		"url": "https://hls-01-radio7.emgsound.ru/13/112/playlist.m3u8",
 		"type": "fm",
 		"website": "https://radio7.ru"
+	},
+	{
+		"name": "Хорошее радио",
+		"url": "https://hr.amgradio.ru/Horoshee",
+		"type": "independent",
+		"website": "https://horoshee-radio.ru"
 	},
 	{
 		"name": "Зайцев FM (Pop)",
