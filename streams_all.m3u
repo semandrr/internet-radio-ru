@@ -37,6 +37,10 @@ https://hls-01-gpm.hostingradio.ru/humorfm7/128/playlist.m3u8
 https://hls-01-chanson.hostingradio.ru/chanson/112/playlist.m3u8
 #EXTINF:-1,Радио 7 на семи холмах
 https://hls-01-radio7.emgsound.ru/13/112/playlist.m3u8
+#EXTINF:-1,Радио Дача
+http://microit.n340.com:9000/VgMv0WV17ZVx1uuo_12_dacha_128_reg_1093
+#EXTINF:-1,Love Radio
+http://microit.n340.com:9000/VgMv0WV17ZVx1uuo_12_love_64_reg_44
 #EXTINF:-1,Хорошее радио
 https://hr.amgradio.ru/Horoshee
 #EXTINF:-1,Зайцев FM (Pop)
