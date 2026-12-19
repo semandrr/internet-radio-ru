@@ -31,10 +31,6 @@ https://rusradio.hostingradio.ru/rusradio96.aacp
 https://hls-01-gpm.hostingradio.ru/avtoradio7/128/playlist.m3u8
 #EXTINF:-1,Детское радио
 https://hls-01-gpm.hostingradio.ru/detifm495/128/playlist.m3u8
-#EXTINF:-1,Радио Дача
-https://stream2.n340.com/12_dacha_64_reg_315?type=aac&UID=7FA28597B211A42504616C3101AD9315
-#EXTINF:-1,Love Radio
-https://stream2.n340.com/12_love_64_reg_44?type=aac&UID=7FA28597B211A42504616C3101AD9315
 #EXTINF:-1,Юмор FM
 https://hls-01-gpm.hostingradio.ru/humorfm7/128/playlist.m3u8
 #EXTINF:-1,Радио Шансон
