@@ -1,4 +1,4 @@
-# internet-radio-ru (IRR)
+# internet-radio-ru (IRR) [![Update radio playlists](https://github.com/semandrr/internet-radio-ru/actions/workflows/update.yml/badge.svg)](https://github.com/semandrr/internet-radio-ru/actions/workflows/update.yml)
 
 Списки Интернет-радио станций в виде M3U плейлистов, вещающих в городах России и тех, которые не имеют известных FM-частот.
 
@@ -16,9 +16,19 @@
 
 ## Хотите добавить вашу любимую радиостанцию/исправить битую ссылку?
 
-Просто отправьте [pull request](https://github.com/semandrr/internet-radio-ru/pulls) со всеми необходимыми правками в файле [`stations.json`](https://github.com/semandrr/internet-radio-ru/blob/main/stations.json). M3U-файлы **никогда** напрямую не редактируются - за это ответственнен Bash-скрипт [`update.sh`](https://github.com/semandrr/internet-radio-ru/blob/main/update.sh).
+Просто отправьте [pull request](https://github.com/semandrr/internet-radio-ru/pulls) со всеми необходимыми правками в файле [`stations.json`](https://github.com/semandrr/internet-radio-ru/blob/main/stations.json). M3U-файлы **никогда** напрямую не редактируются - за это ответственнен Bash-скрипт [`update.sh`](https://github.com/semandrr/internet-radio-ru/blob/main/update.sh), запускаемый автоматически каждые 3 часа через [GitHub Actions](https://github.com/semandrr/internet-radio-ru/blob/main/.github/workflows/update.yml).
 
-Если вы никогда не работали с Git и интерфейсом GitHub, то можно также создать [запрос (issue)](https://github.com/semandrr/internet-radio-ru/issues).
+Если вы никогда не работали с Git и интерфейсом GitHub, то можно также создать [запрос (issue)](https://github.com/semandrr/internet-radio-ru/issues) с названием радиостанции, её описанием и с ссылкой на сам поток.
+
+Перед тем, как запрашивать добавление той или иной радиостанции, проверьте следующее (в случае несовпадения **хотя бы одного** пункта запрос будет отклонён):
+
+1. Сама ссылка на поток работает стабильно и не "отваливается" каждые несколько минут - в этом можно убедиться, прослушав его некоторое время (лучше всего 1-5 минут).
+
+2. Наличие известных FM-частот (чаще всего указаны на официальном сайте радиостанции). Если существуют 3 частоты и более в разных городах - им присваивается тип `fm`, иначе - `independent`. В соответствии с типом ссылка на поток будет автоматически добавлена в один из M3U-плейлистов - либо [`streams_fm.m3u`](https://raw.githubusercontent.com/semandrr/internet-radio-ru/refs/heads/main/streams_fm.m3u), либо [`streams_independent.m3u`](https://raw.githubusercontent.com/semandrr/internet-radio-ru/refs/heads/main/streams_independent.m3u).
+
+3. В случае типа `independent` - убедитесь, что радиостанция достаточно популярна (в том числе, если вы сам владелец радиостанции): радиостанции-однодневки без какого-либо постоянного числа зрителей добавляться **не будут**.
+
+4. Качество самого аудиопотока и тип: в репозиторий принимаются только те ссылки, которые обеспечивают максимально допустимое качество аудио (чаще всего - это 128kbps MP3, реже 256kbps MP3 или HLS-потоки в виде `playlist.m3u8` файлов). **Не принимаются** ссылки на трансляции на YouTube, Twitch и иные подобные сервисы (если этого не очевидно из содержимого данного репозитория).
 
 ## Отказ от ответственности
 
@@ -28,4 +38,4 @@
 
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](LICENSE)
 
-Все плейлисты (кроме самих ссылок на трансляции - они принадлежат правообладателям), а также скрипты отданы в общественное достояние. Вы имеете право делать с содержимым данного репозитория всё что угодно, в том числе и включать скрипты или плейлисты в проприетарное программное обеспечение.
+Все плейлисты (кроме самих ссылок на трансляции - они принадлежат правообладателям), а также скрипты переданы в общественное достояние. Вы имеете право делать с содержимым данного репозитория всё что угодно, в том числе включать плейлисты или скрипты в проприетарное программное обеспечение.
