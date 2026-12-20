@@ -3,7 +3,7 @@ set -euo pipefail
 
 script_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 stations_file="$script_dir/stations.json"
-timeout=10
+timeout=7
 update_jobs=16
 
 for command_name in curl jq xargs; do
