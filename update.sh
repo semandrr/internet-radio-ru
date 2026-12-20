@@ -80,7 +80,11 @@ while IFS=$'\t' read -r name url station_type; do [[ -n "$name" ]] || continue
 		fi
 		printf 'Available: %s\n' "$name"
 	else
-		printf 'Unavailable (%s error: %s): %s\n' "$error_type" "$error_code" "$name"
+		if [[ "$error_type" == "http" && "$error_code" == 200 ]]; then
+			printf 'Unavailable (200 OK, but got a regular web-page): %s\n' "$name"
+		else
+			printf 'Unavailable (%s error: %s): %s\n' "$error_type" "$error_code" "$name"
+		fi
 	fi
 	index=$((index + 1))
 done < "$tmp_dir/stations.tsv"
