@@ -4,7 +4,7 @@ set -euo pipefail
 script_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 stations_file="$script_dir/stations.json"
 timeout=7
-update_jobs=16
+update_jobs=50
 
 for command_name in curl jq xargs; do
 	if ! command -v "$command_name" >/dev/null 2>&1; then
