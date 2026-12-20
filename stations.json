@@ -27,13 +27,13 @@
 		"name": "Ретро FM",
 		"url": "https://retro.hostingradio.ru:8043/retro256.mp3",
 		"type": "fm",
-		"website": "https://energyfm.ru"
+		"website": "https://retrofm.ru"
 	},
 	{
 		"name": "Радио Энерджи (NRJ)",
 		"url": "https://hls-01-gpm.hostingradio.ru/energyfm7/128/playlist.m3u8",
 		"type": "fm",
-		"website": "https://retrofm.ru"
+		"website": "https://energyfm.ru"
 	},
 	{
 		"name": "Европа Плюс (Europa Plus)",
