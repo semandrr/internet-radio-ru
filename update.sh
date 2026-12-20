@@ -6,7 +6,7 @@ stations_file="$script_dir/stations.json"
 timeout=10
 update_jobs=16
 
-for command_name in curl jq awk xargs; do
+for command_name in curl jq xargs; do
 	if ! command -v "$command_name" >/dev/null 2>&1; then
 	    printf 'Error: %s is required to run this script.\n' "$command_name" >&2
 	    exit 1
@@ -42,15 +42,16 @@ jq --join-output 'to_entries[] | .key, "\u0000", .value.name, "\u0000", .value.u
 if [[ -s "$tmp_dir/stations.nul" ]]; then
     xargs -0 -n 4 -P "$update_jobs" bash -c '
     tmp_dir=$1
+    timeout=$2
     index=$3
     url=$5
-    if result=$(curl -L -s -o /dev/null --connect-timeout "$2" --max-time "$2" --range 0-0 --write-out "%{http_code} %{size_download}" -- "$url" 2>/dev/null); then
+    if result=$(curl -L -s -o /dev/null -A "AIMP/4.40" -H "Icy-MetaData: 1" --connect-timeout 5 --max-time "$timeout" --write-out "%{http_code} %{size_download} %{content_type}" -- "$url" 2>/dev/null); then
 	    curl_status=0
     else
 	    curl_status=$?
     fi
-    read -r http_code bytes_received <<< "$result"
-    if [[ "$http_code" =~ ^2[0-9][0-9]$ ]] && [[ "$bytes_received" =~ ^[0-9]+([.][0-9]+)?$ ]] && awk -v bytes="$bytes_received" "BEGIN { exit !(bytes > 0) }" && { (( curl_status == 0 )) || (( curl_status == 28 )); }; then
+    read -r http_code bytes_received content_type <<< "$result"
+    if [[ "$http_code" =~ ^2[0-9][0-9]$ ]] && [[ "$bytes_received" =~ ^[0-9]+$ ]] && (( bytes_received > 0 )) && (( curl_status == 0 )) || (( curl_status == 28 )) && [[ ! "$content_type" =~ ^text/html ]]; then
 	    printf "yes\n" > "$tmp_dir/status.$index"
     elif [[ "$http_code" == "000" ]]; then
 	    printf "no\tcurl\t%s\n" "$curl_status" > "$tmp_dir/status.$index"
