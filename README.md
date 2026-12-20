@@ -8,7 +8,7 @@
 
 Просто добавьте одну из ссылок ниже в ваш медиа-плеер, поддерживающий трансляции из M3U-плейлистов (на сегодняшний день это практически все медиа-плееры, но рекомендуется использовать [AIMP](https://aimp.ru) или [VLC](https://videolan.org)).
 
-**Рекомендуется** использовать [`streams_all.m3u`](https://raw.githubusercontent.com/semandrr/internet-radio-ru/refs/heads/main/streams_all.m3u), однако при необходимости можно использовать и другие M3U файлы:
+**Рекомендуется** использовать [`streams_all.m3u`](https://raw.githubusercontent.com/semandrr/internet-radio-ru/refs/heads/main/streams_all.m3u), однако при необходимости можно использовать и другие M3U-файлы:
 
 - [`streams_fm.m3u`](https://raw.githubusercontent.com/semandrr/internet-radio-ru/refs/heads/main/streams_fm.m3u) - только те радиостанции, у которых существуют как минимум 3 FM-частоты в разных городах.
 
@@ -16,7 +16,7 @@
 
 ## Хотите добавить вашу любимую радиостанцию/исправить битую ссылку?
 
-Просто отправьте [pull request](https://github.com/semandrr/internet-radio-ru/pulls) со всеми необходимыми правками в файле [`stations.json`](stations.json). M3U плейлисты **никогда** напрямую не редактируются - за это ответственнен Bash-скрипт [`update.sh`](update.sh), запускаемый автоматически при загрузке нового JSON-файла в репозиторий и каждые 3 часа через [GitHub Actions](.github/workflows/update.yml).
+Просто отправьте [pull request](https://github.com/semandrr/internet-radio-ru/pulls) со всеми необходимыми правками в файле [`stations.json`](stations.json). M3U-плейлисты **никогда** напрямую не редактируются - за это ответственнен Bash-скрипт [`update.sh`](update.sh), запускаемый автоматически при загрузке нового JSON-файла в репозиторий и каждые 3 часа через [GitHub Actions](.github/workflows/update.yml).
 
 Если вы никогда не работали с Git и интерфейсом GitHub, то можно также создать [запрос (issue)](https://github.com/semandrr/internet-radio-ru/issues) с названием радиостанции, её описанием и с ссылкой на сам поток.
 
