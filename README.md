@@ -6,13 +6,22 @@
 
 ## Как использовать?
 
-Просто добавьте одну из ссылок ниже в ваш медиа-плеер, поддерживающий трансляции из M3U-плейлистов (на сегодняшний день это практически все медиа-плееры, но рекомендуется использовать [AIMP](https://aimp.ru) или [VLC](https://videolan.org)).
+Просто скопируйте одну из ссылок ниже и добавьте её в ваш медиаплеер по URL (в **AIMP** на ПК - клавиша `Ctrl+U`, в **VLC** - `Ctrl+N`, в **AIMP для Android** - *Управление плейлистами -> "+" -> Импортировать плейлист по ссылке*).
 
-**Рекомендуется** использовать [`streams_all.m3u`](https://raw.githubusercontent.com/semandrr/internet-radio-ru/refs/heads/main/streams_all.m3u), однако при необходимости можно использовать и другие M3U-файлы:
+* **Все радиостанции** (`streams_all.m3u` - рекомендуется):
+  ```text
+  https://raw.githubusercontent.com/semandrr/internet-radio-ru/refs/heads/main/streams_all.m3u
+  ```
 
-- [`streams_fm.m3u`](https://raw.githubusercontent.com/semandrr/internet-radio-ru/refs/heads/main/streams_fm.m3u) - только те радиостанции, у которых существуют как минимум 3 FM-частоты в разных городах.
+* **Только FM-радиостанции** (`streams_fm.m3u` - станции, имеющие от 3 FM-частот в разных городах):
+  ```text
+  https://raw.githubusercontent.com/semandrr/internet-radio-ru/refs/heads/main/streams_fm.m3u
+  ```
 
-- [`streams_independent.m3u`](https://raw.githubusercontent.com/semandrr/internet-radio-ru/refs/heads/main/streams_independent.m3u) - только те радиостанции, которые вещают только в Интернете, либо имеют меньше известных трёх FM-частот в разных городах (как правило - это радиостанции, вещающие только в единственном городе либо просто независимые от тех или иных энтузиастов, но при этом достаточно популярные чтобы иметь место в плейлисте).
+* **Независимые и локальные** (`streams_independent.m3u` — достаточно популярные интернет-станции от энтузиастов или имеющие менее чем 3 FM-частоты в разных городах):
+  ```text
+  https://raw.githubusercontent.com/semandrr/internet-radio-ru/refs/heads/main/streams_independent.m3u
+  ```
 
 ## Хотите добавить вашу любимую радиостанцию/исправить битую ссылку?
 
