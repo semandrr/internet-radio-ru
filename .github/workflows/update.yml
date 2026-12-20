@@ -8,6 +8,7 @@ on:
       - main
     paths:
       - 'stations.json'
+      - 'update.sh'
   workflow_dispatch:
 
 permissions:
