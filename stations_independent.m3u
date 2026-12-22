@@ -1,0 +1,43 @@
+#EXTM3U
+#EXTINF:-1,Хорошее радио
+https://hr.amgradio.ru/Horoshee
+#EXTINF:-1,Зайцев FM (Pop)
+https://abs.zaycev.fm/pop256k
+#EXTINF:-1,Зайцев FM (Disco)
+https://abs.zaycev.fm/disco256k
+#EXTINF:-1,Зайцев FM (Club)
+https://abs.zaycev.fm/club256k
+#EXTINF:-1,Зайцев FM (NewRock)
+https://abs.zaycev.fm/rock256k
+#EXTINF:-1,Зайцев FM (RnB)
+https://abs.zaycev.fm/rnb256k
+#EXTINF:-1,Зайцев FM (Шансон)
+https://abs.zaycev.fm/shanson256k
+#EXTINF:-1,Зайцев FM (Rus)
+https://abs.zaycev.fm/rus256k
+#EXTINF:-1,Зайцев FM (Relax)
+https://abs.zaycev.fm/relax256k
+#EXTINF:-1,Зайцев FM (Зайчата)
+https://abs.zaycev.fm/zaychata256k
+#EXTINF:-1,Зайцев FM (K-Pop)
+https://abs.zaycev.fm/kpop256k
+#EXTINF:-1,Зайцев FM (Rap)
+https://abs.zaycev.fm/rap256k
+#EXTINF:-1,Зайцев FM (Metal)
+https://abs.zaycev.fm/metal256k
+#EXTINF:-1,Зайцев FM (Bass)
+https://abs.zaycev.fm/bass256k
+#EXTINF:-1,Зайцев FM (Love)
+https://abs.zaycev.fm/love256k
+#EXTINF:-1,Зайцев FM (RuRock)
+https://abs.zaycev.fm/rurock256k
+#EXTINF:-1,Зайцев FM (Folk)
+https://abs.zaycev.fm/folk256k
+#EXTINF:-1,Зайцев FM (Classic)
+https://abs.zaycev.fm/classic256k
+#EXTINF:-1,РадиоКанск
+https://azura-cast.radiokansk.ru/public/radiokansk/playlist.m3u
+#EXTINF:-1,Красноярск - Главный
+https://streamer01.1028.fm:8443/arstream
+#EXTINF:-1,Радио 99.1 FM
+https://online.99-1.ru/hls/live.m3u8
