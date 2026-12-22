@@ -91,7 +91,7 @@ while IFS=$'\t' read -r name url station_type website; do [[ -n "$name" ]] || co
 		if [[ "$station_type" == "fm" ]]; then
 			printf '| %s | %s | %s |\n' "$station_name" "FM" "$website" >> "$tmp_dir/stations.md"
 		else
-			printf '| %s | %s | %s |\n' "$station_name" "Независимая/локальная" "$website" >> "$tmp_dir/stations.md"
+			printf '| %s | %s | %s |\n' "$station_name" "Независимая/местная" "$website" >> "$tmp_dir/stations.md"
 		fi
 	else
 		if [[ "$error_type" == "http" && "$error_code" == 200 ]]; then

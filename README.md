@@ -18,7 +18,7 @@
   https://raw.githubusercontent.com/semandrr/internet-radio-ru/refs/heads/main/streams_fm.m3u
   ```
 
-* **Независимые и локальные** (`streams_independent.m3u` - достаточно популярные интернет-станции от энтузиастов или имеющие менее чем 3 FM-частоты в разных городах):
+* **Независимые и местные** (`streams_independent.m3u` - достаточно популярные интернет-станции от энтузиастов или имеющие менее чем 3 FM-частоты в разных городах):
   ```text
   https://raw.githubusercontent.com/semandrr/internet-radio-ru/refs/heads/main/streams_independent.m3u
   ```
