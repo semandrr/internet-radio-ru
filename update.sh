@@ -61,9 +61,9 @@ if [[ -s "$tmp_dir/stations.nul" ]]; then
     fi' _ "$tmp_dir" "$timeout" < "$tmp_dir/stations.nul"
 fi
 
-printf '#EXTM3U\n' > "$tmp_dir/streams_fm.m3u"
-printf '#EXTM3U\n' > "$tmp_dir/streams_independent.m3u"
-printf '#EXTM3U\n' > "$tmp_dir/streams_all.m3u"
+printf '#EXTM3U\n' > "$tmp_dir/stations_fm.m3u"
+printf '#EXTM3U\n' > "$tmp_dir/stations_independent.m3u"
+printf '#EXTM3U\n' > "$tmp_dir/stations_all.m3u"
 
 count_all=0
 count_fm=0
@@ -77,14 +77,14 @@ while IFS=$'\t' read -r name url station_type website; do [[ -n "$name" ]] || co
 	fi
 	read -r available error_type error_code < "$tmp_dir/status.$index"
 	if [[ "$available" == yes ]]; then
-		printf '#EXTINF:-1,%s\n%s\n' "$name" "$url" >> "$tmp_dir/streams_all.m3u"
+		printf '#EXTINF:-1,%s\n%s\n' "$name" "$url" >> "$tmp_dir/stations_all.m3u"
 		count_all=$((count_all + 1))
 		if [[ "$station_type" == "fm" ]]; then
 			count_fm=$((count_fm + 1))
-			printf '#EXTINF:-1,%s\n%s\n' "$name" "$url" >> "$tmp_dir/streams_fm.m3u"
+			printf '#EXTINF:-1,%s\n%s\n' "$name" "$url" >> "$tmp_dir/stations_fm.m3u"
 		else
 			count_independent=$((count_independent + 1))
-			printf '#EXTINF:-1,%s\n%s\n' "$name" "$url" >> "$tmp_dir/streams_independent.m3u"
+			printf '#EXTINF:-1,%s\n%s\n' "$name" "$url" >> "$tmp_dir/stations_independent.m3u"
 		fi
 		printf 'Available: %s\n' "$name"
 		station_name=${name//\\/\\\\}
@@ -117,7 +117,7 @@ FM: **$count_fm**
 |---|---|---|
 EOF
 cat "$tmp_dir/station_rows.md" >> "$tmp_dir/stations.md"
-mv -- "$tmp_dir/streams_fm.m3u" "$script_dir/streams_fm.m3u"
-mv -- "$tmp_dir/streams_independent.m3u" "$script_dir/streams_independent.m3u"
-mv -- "$tmp_dir/streams_all.m3u" "$script_dir/streams_all.m3u"
+mv -- "$tmp_dir/stations_fm.m3u" "$script_dir/stations_fm.m3u"
+mv -- "$tmp_dir/stations_independent.m3u" "$script_dir/stations_independent.m3u"
+mv -- "$tmp_dir/stations_all.m3u" "$script_dir/stations_all.m3u"
 mv -- "$tmp_dir/stations.md" "$script_dir/stations.md"
