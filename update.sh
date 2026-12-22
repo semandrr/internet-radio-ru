@@ -108,7 +108,9 @@ cat > "$tmp_dir/stations.md" << EOF
 # Доступные радиостанции
 
 Доступно всего: **$count_all**
+
 FM: **$count_fm**
+
 Независимых: **$count_independent**
 
 | Радиостанция | Тип | Сайт |
