@@ -29,7 +29,7 @@ if [[ ! -r "$stations_file" ]]; then
 fi
 
 printf 'Regenerating playlists, please wait...\n'
-if ! jq -e 'type == "array" and all(.[]; (.name | type == "string" and length > 0) and (.url | type == "string" and length > 0) and (.type == "fm" or .type == "independent") and ([.name, .url] | all(.[]; test("[\\t\\r\\n]") | not)))' "$stations_file" > /dev/null; then
+if ! jq -e 'type == "array" and all(.[]; (.name | type == "string" and length > 0) and (.url | type == "string" and length > 0) and (.type == "fm" or .type == "independent") and ([.name, .url] | all(.[]; test("[\\t\\r\\n]") | not)) and (.website | type == "string" and length > 0 and (test("[\\t\\r\\n|<>]") | not)))' "$stations_file" > /dev/null; then
 	printf 'Error: stations file (stations.json) must be a JSON array with non-empty name/url strings and type "fm" or "independent".\n' >&2
 	exit 1
 fi
@@ -37,7 +37,7 @@ fi
 tmp_dir="$(mktemp -d "$script_dir/.update.XXXXXX")"
 trap 'rm -rf -- "$tmp_dir"' EXIT
 
-jq -r '.[] | [.name, .url, .type] | join("\t")' "$stations_file" > "$tmp_dir/stations.tsv"
+jq -r '.[] | [.name, .url, .type, .website] | join("\t")' "$stations_file" > "$tmp_dir/stations.tsv"
 jq --join-output 'to_entries[] | .key, "\u0000", .value.name, "\u0000", .value.url, "\u0000", .value.type, "\u0000"' "$stations_file" > "$tmp_dir/stations.nul"
 
 if [[ -s "$tmp_dir/stations.nul" ]]; then
@@ -64,9 +64,15 @@ fi
 printf '#EXTM3U\n' > "$tmp_dir/streams_fm.m3u"
 printf '#EXTM3U\n' > "$tmp_dir/streams_independent.m3u"
 printf '#EXTM3U\n' > "$tmp_dir/streams_all.m3u"
+cat > "$tmp_dir/stations.md" <<'EOF'
+# Все доступные радиостанции
+
+| Радиостанция | Тип | Сайт |
+|---|---|---|
+EOF
 
 index=0
-while IFS=$'\t' read -r name url station_type; do [[ -n "$name" ]] || continue
+while IFS=$'\t' read -r name url station_type website; do [[ -n "$name" ]] || continue
 	if [[ ! -r "$tmp_dir/status.$index" ]]; then
 		printf 'Error: missing result for station: %s\n' "$name" >&2
 		exit 1
@@ -80,6 +86,13 @@ while IFS=$'\t' read -r name url station_type; do [[ -n "$name" ]] || continue
 			printf '#EXTINF:-1,%s\n%s\n' "$name" "$url" >> "$tmp_dir/streams_independent.m3u"
 		fi
 		printf 'Available: %s\n' "$name"
+		station_name=${name//\\/\\\\}
+		station_name=${station_name//|/\\|}
+		if [[ "$station_type" == "fm" ]]; then
+			printf '| %s | %s | %s |\n' "$station_name" "FM" "$website" >> "$tmp_dir/stations.md"
+		else
+			printf '| %s | %s | %s |\n' "$station_name" "Независимая/локальная" "$website" >> "$tmp_dir/stations.md"
+		fi
 	else
 		if [[ "$error_type" == "http" && "$error_code" == 200 ]]; then
 			printf 'Unavailable (200 OK, but got a regular web-page): %s\n' "$name"
@@ -93,3 +106,4 @@ done < "$tmp_dir/stations.tsv"
 mv -- "$tmp_dir/streams_fm.m3u" "$script_dir/streams_fm.m3u"
 mv -- "$tmp_dir/streams_independent.m3u" "$script_dir/streams_independent.m3u"
 mv -- "$tmp_dir/streams_all.m3u" "$script_dir/streams_all.m3u"
+mv -- "$tmp_dir/stations.md" "$script_dir/stations.md"

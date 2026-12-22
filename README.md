@@ -23,6 +23,8 @@
   https://raw.githubusercontent.com/semandrr/internet-radio-ru/refs/heads/main/streams_independent.m3u
   ```
 
+Помимо импорта M3U-плейлиста в медиаплеер, список всех доступных радиостанций можно также посмотреть в файле [stations.md](stations.md), оформленный в виде Markdown-таблицы - как и плейлисты, он также обновляется каждые 3 часа.
+
 ## Хотите добавить вашу любимую радиостанцию/исправить битую ссылку?
 
 Просто отправьте [pull request](https://github.com/semandrr/internet-radio-ru/pulls) со всеми необходимыми правками в файле [`stations.json`](stations.json). M3U-плейлисты **никогда** напрямую не редактируются - за это ответственнен Bash-скрипт [`update.sh`](update.sh), запускаемый автоматически при загрузке нового JSON-файла в репозиторий и каждые 3 часа через [GitHub Actions](.github/workflows/update.yml).
