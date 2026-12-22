@@ -64,7 +64,7 @@ fi
 printf '#EXTM3U\n' > "$tmp_dir/streams_fm.m3u"
 printf '#EXTM3U\n' > "$tmp_dir/streams_independent.m3u"
 printf '#EXTM3U\n' > "$tmp_dir/streams_all.m3u"
-cat > "$tmp_dir/stations.md" <<'EOF'
+cat > "$tmp_dir/stations.md" << 'EOF'
 # Все доступные радиостанции
 
 | Радиостанция | Тип | Сайт |
