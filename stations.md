@@ -23,24 +23,24 @@
 | Радио 7 на семи холмах | FM | https://radio7.ru |
 | Радио Дача | FM | https://radiodacha.ru |
 | Love Radio | FM | https://loveradio.ru |
-| Хорошее радио | Независимая/локальная | https://horoshee-radio.ru |
-| Зайцев FM (Pop) | Независимая/локальная | https://zaycev.fm |
-| Зайцев FM (Disco) | Независимая/локальная | https://zaycev.fm |
-| Зайцев FM (Club) | Независимая/локальная | https://zaycev.fm |
-| Зайцев FM (NewRock) | Независимая/локальная | https://zaycev.fm |
-| Зайцев FM (RnB) | Независимая/локальная | https://zaycev.fm |
-| Зайцев FM (Шансон) | Независимая/локальная | https://zaycev.fm |
-| Зайцев FM (Rus) | Независимая/локальная | https://zaycev.fm |
-| Зайцев FM (Relax) | Независимая/локальная | https://zaycev.fm |
-| Зайцев FM (Зайчата) | Независимая/локальная | https://zaycev.fm |
-| Зайцев FM (K-Pop) | Независимая/локальная | https://zaycev.fm |
-| Зайцев FM (Rap) | Независимая/локальная | https://zaycev.fm |
-| Зайцев FM (Metal) | Независимая/локальная | https://zaycev.fm |
-| Зайцев FM (Bass) | Независимая/локальная | https://zaycev.fm |
-| Зайцев FM (Love) | Независимая/локальная | https://zaycev.fm |
-| Зайцев FM (RuRock) | Независимая/локальная | https://zaycev.fm |
-| Зайцев FM (Folk) | Независимая/локальная | https://zaycev.fm |
-| Зайцев FM (Classic) | Независимая/локальная | https://zaycev.fm |
-| РадиоКанск | Независимая/локальная | https://radiokansk.ru |
-| Красноярск - Главный | Независимая/локальная | https://1028.fm |
-| Радио 99.1 FM | Независимая/локальная | https://99-1.ru |
+| Хорошее радио | Независимая/местная | https://horoshee-radio.ru |
+| Зайцев FM (Pop) | Независимая/местная | https://zaycev.fm |
+| Зайцев FM (Disco) | Независимая/местная | https://zaycev.fm |
+| Зайцев FM (Club) | Независимая/местная | https://zaycev.fm |
+| Зайцев FM (NewRock) | Независимая/местная | https://zaycev.fm |
+| Зайцев FM (RnB) | Независимая/местная | https://zaycev.fm |
+| Зайцев FM (Шансон) | Независимая/местная | https://zaycev.fm |
+| Зайцев FM (Rus) | Независимая/местная | https://zaycev.fm |
+| Зайцев FM (Relax) | Независимая/местная | https://zaycev.fm |
+| Зайцев FM (Зайчата) | Независимая/местная | https://zaycev.fm |
+| Зайцев FM (K-Pop) | Независимая/местная | https://zaycev.fm |
+| Зайцев FM (Rap) | Независимая/местная | https://zaycev.fm |
+| Зайцев FM (Metal) | Независимая/местная | https://zaycev.fm |
+| Зайцев FM (Bass) | Независимая/местная | https://zaycev.fm |
+| Зайцев FM (Love) | Независимая/местная | https://zaycev.fm |
+| Зайцев FM (RuRock) | Независимая/местная | https://zaycev.fm |
+| Зайцев FM (Folk) | Независимая/местная | https://zaycev.fm |
+| Зайцев FM (Classic) | Независимая/местная | https://zaycev.fm |
+| РадиоКанск | Независимая/местная | https://radiokansk.ru |
+| Красноярск - Главный | Независимая/местная | https://1028.fm |
+| Радио 99.1 FM | Независимая/местная | https://99-1.ru |
