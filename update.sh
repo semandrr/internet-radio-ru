@@ -68,6 +68,7 @@ printf '#EXTM3U\n' > "$tmp_dir/stations_all.m3u"
 count_all=0
 count_fm=0
 count_independent=0
+count_broken=0
 : > "$tmp_dir/station_rows.md"
 index=0
 while IFS=$'\t' read -r name url station_type website; do [[ -n "$name" ]] || continue
@@ -95,6 +96,7 @@ while IFS=$'\t' read -r name url station_type website; do [[ -n "$name" ]] || co
 			printf '| %s | %s | %s |\n' "$station_name" "Независимая/местная" "$website" >> "$tmp_dir/station_rows.md"
 		fi
 	else
+		count_broken=$((count_broken + 1))
 		if [[ "$error_type" == "http" && "$error_code" == 200 ]]; then
 			printf 'Unavailable (200 OK, but got a regular web-page): %s\n' "$name"
 		else
@@ -112,6 +114,8 @@ cat > "$tmp_dir/stations.md" << EOF
 FM: **$count_fm**
 
 Независимых: **$count_independent**
+
+Неработающих на момент обновления: **$count_broken**
 
 | Радиостанция | Тип | Сайт |
 |---|---|---|
