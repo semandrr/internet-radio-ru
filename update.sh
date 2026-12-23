@@ -106,16 +106,19 @@ while IFS=$'\t' read -r name url station_type website; do [[ -n "$name" ]] || co
 	index=$((index + 1))
 done < "$tmp_dir/stations.tsv"
 
+last_update=$(TZ='Europe/Moscow' date)
 cat > "$tmp_dir/stations.md" << EOF
-# Доступные радиостанции
+# Радиостанции
 
-Доступно всего: **$count_all**
+На момент последнего обновления ($last_update) доступно:
 
-FM: **$count_fm**
+* Всего: **$count_all**
 
-Независимых: **$count_independent**
+* FM: **$count_fm**
 
-Неработающих на момент обновления: **$count_broken**
+* Независимых: **$count_independent**
+
+Неработающих на момент обновления (отсутствуют в плейлистах и данном списке, желательно чтобы это значение всегда было 0): **$count_broken**
 
 | Радиостанция | Тип | Сайт |
 |---|---|---|
