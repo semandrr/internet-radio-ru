@@ -29,13 +29,13 @@ jobs:
 
       - name: Commit changed playlists
         run: |
-          if git diff --quiet -- stations_all.m3u stations_fm.m3u stations_independent.m3u stations.md; then
+          if git diff --quiet -- stations_all.m3u stations_fm.m3u stations_independent.m3u; then
             echo "No playlist changes or dead links found."
             exit 0
           fi
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- stations_all.m3u stations_fm.m3u stations_independent.m3u stations.md
+          git add -- stations_all.m3u stations_fm.m3u stations_independent.m3u
           git commit -m "chore: update radio playlists"
           git push
