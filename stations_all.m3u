@@ -41,6 +41,10 @@ https://hls-01-radio7.emgsound.ru/13/112/playlist.m3u8
 http://microit.n340.com:9000/VgMv0WV17ZVx1uuo_12_dacha_128_reg_1093
 #EXTINF:-1,Love Radio
 http://microit.n340.com:9000/VgMv0WV17ZVx1uuo_12_love_64_reg_44
+#EXTINF:-1,Radio Record
+https://hls-01-radiorecord.hostingradio.ru/record/playlist.m3u8
+#EXTINF:-1,Милицейская Волна
+https://radiomv.hostingradio.ru:80/radiomv128.mp3
 #EXTINF:-1,Хорошее радио
 https://hr.amgradio.ru/Horoshee
 #EXTINF:-1,Зайцев FM (Pop)
@@ -83,3 +87,5 @@ https://azura-cast.radiokansk.ru/public/radiokansk/playlist.m3u
 https://streamer01.1028.fm:8443/arstream
 #EXTINF:-1,Радио 99.1 FM
 https://online.99-1.ru/hls/live.m3u8
+#EXTINF:-1,Эльдорадио
+https://hls-01-eldoradio.emgsound.ru/4/playlist.m3u8

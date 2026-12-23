@@ -41,3 +41,5 @@ https://azura-cast.radiokansk.ru/public/radiokansk/playlist.m3u
 https://streamer01.1028.fm:8443/arstream
 #EXTINF:-1,Радио 99.1 FM
 https://online.99-1.ru/hls/live.m3u8
+#EXTINF:-1,Эльдорадио
+https://hls-01-eldoradio.emgsound.ru/4/playlist.m3u8
