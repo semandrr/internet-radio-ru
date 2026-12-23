@@ -126,6 +126,18 @@
 		"website": "https://loveradio.ru"
 	},
 	{
+		"name": "Radio Record",
+		"url": "https://hls-01-radiorecord.hostingradio.ru/record/playlist.m3u8",
+		"type": "fm",
+		"website": "https://radiorecord.ru"
+	},
+	{
+		"name": "Милицейская Волна",
+		"url": "https://radiomv.hostingradio.ru:80/radiomv128.mp3",
+		"type": "fm",
+		"website": "https://radiomv.ru"
+	},
+	{
 		"name": "Хорошее радио",
 		"url": "https://hr.amgradio.ru/Horoshee",
 		"type": "independent",
@@ -250,5 +262,11 @@
 		"url": "https://online.99-1.ru/hls/live.m3u8",
 		"type": "independent",
 		"website": "https://99-1.ru"
+	},
+	{
+		"name": "Эльдорадио",
+		"url": "https://hls-01-eldoradio.emgsound.ru/4/playlist.m3u8",
+		"type": "independent",
+		"website": "https://eldoradio.ru"
 	}
 ]
