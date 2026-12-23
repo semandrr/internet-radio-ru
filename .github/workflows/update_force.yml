@@ -1,0 +1,28 @@
+name: Update radio playlists (forcefully without git diff)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-radio-playlists
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Regenerate playlists
+        run: ./update.sh
+
+      - name: Commit changed playlists
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- stations_all.m3u stations_fm.m3u stations_independent.m3u stations.md stations_broken.md
+          git commit -m "chore: update radio playlists (forced)"
+          git push
