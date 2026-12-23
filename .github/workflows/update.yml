@@ -29,7 +29,7 @@ jobs:
 
       - name: Commit changed playlists
         run: |
-          if git diff --quiet -- stations_all.m3u stations_fm.m3u stations_independent.m3u stations_broken.md; then
+          if git diff --quiet -- stations_all.m3u stations_fm.m3u stations_independent.m3u stations.md stations_broken.md; then
             echo "No playlist changes or dead links found."
             exit 0
           fi
