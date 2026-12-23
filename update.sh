@@ -117,7 +117,7 @@ last_update=$(LC_TIME=ru_RU.UTF-8 TZ=Europe/Moscow date '+%A, %d %B %Y, %H:%M:%S
 cat > "$tmp_dir/stations.md" << EOF
 # Радиостанции
 
-На момент последнего обновления ($last_update по МСК) доступно:
+На момент последнего обновления плейлистов ($last_update по МСК) доступно:
 
 * Всего: **$count_all**
 
