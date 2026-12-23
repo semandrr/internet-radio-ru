@@ -10,7 +10,7 @@ FM: **21**
 |---|---|---|
 | Радио России | FM | https://smotrim.ru/radiorus |
 | Вести FM | FM | https://smotrim.ru/channel/199 |
-| Радио Маяк | FM | https://icecast-vgtrk.cdnvideo.ru/mayakfm_mp3_128kbps |
+| Радио Маяк | FM | https://smotrim.ru/channel/81 |
 | Радио Искатель | FM | https://radioiskatel.ru |
 | Ретро FM | FM | https://retrofm.ru |
 | Радио Энерджи (NRJ) | FM | https://energyfm.ru |
