@@ -65,6 +65,16 @@ count_fm=0
 count_independent=0
 count_broken=0
 : > "$tmp_dir/station_rows.md"
+cat > "$tmp_dir/stations_broken.md" << EOF
+# Неработающие радиостанции
+
+Радиостанции, которые на момент обновления плейлистов перестали работать и требуют либо замены ссылки на поток (обычно новая ссылка присутствует на сайте радиостанции), либо полного удаления из файла [[stations.json]](stations.json).
+
+Если таковые отсутствуют, то данная таблица будет пустой.
+
+| Радиостанция | Сайт | Ошибка |
+|---|---|---|
+EOF
 index=0
 while IFS=$'\t' read -r name url station_type website; do [[ -n "$name" ]] || continue
 	if [[ ! -r "$tmp_dir/status.$index" ]]; then
@@ -94,8 +104,10 @@ while IFS=$'\t' read -r name url station_type website; do [[ -n "$name" ]] || co
 		count_broken=$((count_broken + 1))
 		if [[ "$error_type" == "http" && "$error_code" == 200 ]]; then
 			printf 'Unavailable (200 OK, but got a regular web-page): %s\n' "$name"
+			printf '| %s | %s | %s |\n' "$name" "$website" "200 OK, но вместо потока была получена обычная веб-страница" >> "$tmp_dir/stations_broken.md"
 		else
 			printf 'Unavailable (%s error: %s): %s\n' "$error_type" "$error_code" "$name"
+			printf '| %s | %s | %s |\n' "$name" "$website" "Ошибка $error_type: $error_code" >> "$tmp_dir/stations_broken.md"
 		fi
 	fi
 	index=$((index + 1))
@@ -113,7 +125,7 @@ cat > "$tmp_dir/stations.md" << EOF
 
 * Независимых: **$count_independent**
 
-Неработающих на момент обновления (отсутствуют в плейлистах и данном списке, желательно чтобы это значение всегда было 0): **$count_broken**
+[[Неработающих]](stations_broken.md) на момент обновления (отсутствуют в плейлистах и данном списке, желательно чтобы это значение всегда было 0): **$count_broken**
 
 | № | Радиостанция | Тип | Сайт |
 |---|---|---|---|
@@ -123,3 +135,4 @@ mv -- "$tmp_dir/stations_fm.m3u" "$script_dir/stations_fm.m3u"
 mv -- "$tmp_dir/stations_independent.m3u" "$script_dir/stations_independent.m3u"
 mv -- "$tmp_dir/stations_all.m3u" "$script_dir/stations_all.m3u"
 mv -- "$tmp_dir/stations.md" "$script_dir/stations.md"
+mv -- "$tmp_dir/stations_broken.md" "$script_dir/stations_broken.md"
