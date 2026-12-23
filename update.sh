@@ -22,7 +22,7 @@ if [[ ! -r "$stations_file" ]]; then
 	exit 1
 fi
 
-update_jobs=$(jq 'length + 10' stations.json)
+update_jobs=$(jq 'length + 5' stations.json)
 printf 'Regenerating playlists, please wait...\n'
 if ! jq -e 'type == "array" and all(.[]; (.name | type == "string" and length > 0) and (.url | type == "string" and length > 0) and (.type == "fm" or .type == "independent") and ([.name, .url] | all(.[]; test("[\\t\\r\\n]") | not)) and (.website | type == "string" and length > 0 and (test("[\\t\\r\\n|<>]") | not)))' "$stations_file" > /dev/null; then
 	printf 'Error: stations file (stations.json) must be a JSON array with non-empty name/url strings and type "fm" or "independent".\n' >&2
