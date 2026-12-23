@@ -104,10 +104,10 @@ while IFS=$'\t' read -r name url station_type website; do [[ -n "$name" ]] || co
 		count_broken=$((count_broken + 1))
 		if [[ "$error_type" == "http" && "$error_code" == 200 ]]; then
 			printf 'Unavailable (200 OK, but got a regular web-page): %s\n' "$name"
-			printf '| %s | %s | %s |\n' "$name" "$website" "200 OK, но вместо потока была получена обычная веб-страница" >> "$tmp_dir/stations_broken.md"
+			printf '| %s | %s | %s |\n' "$name" "$website" "200 OK, but got a regular web-page" >> "$tmp_dir/stations_broken.md"
 		else
 			printf 'Unavailable (%s error: %s): %s\n' "$error_type" "$error_code" "$name"
-			printf '| %s | %s | %s |\n' "$name" "$website" "Ошибка $error_type: $error_code" >> "$tmp_dir/stations_broken.md"
+			printf '| %s | %s | %s |\n' "$name" "$website" "$error_type error: $error_code" >> "$tmp_dir/stations_broken.md"
 		fi
 	fi
 	index=$((index + 1))
