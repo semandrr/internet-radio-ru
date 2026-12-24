@@ -114,12 +114,11 @@ while IFS=$'\t' read -r name url station_type website; do [[ -n "$name" ]] || co
 	index=$((index + 1))
 done < "$tmp_dir/stations.tsv"
 
-last_update=$(LC_TIME=ru_RU.UTF-8 TZ=Europe/Moscow date '+%A, %d %B %Y, %H:%M:%S')
 cat > "$tmp_dir/stations.md" << EOF
 <!--- Автогенерируемый файл: при автоматическом обновлении все посторонние изменения будут удалены! -->
 # Радиостанции
 
-На момент последнего обновления ($last_update по МСК) доступно:
+На момент последнего обновления доступно:
 
 * Всего: **$count_all**
 
