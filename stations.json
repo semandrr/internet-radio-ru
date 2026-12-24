@@ -138,24 +138,6 @@
 		"website": "https://radiomv.ru"
 	},
 	{
-		"name": "Test FM (example.com)",
-		"url": "https://example.com",
-		"type": "fm",
-		"website": "https://example.com"
-	},
-	{
-		"name": "Test FM (examplebroken.invalid)",
-		"url": "https://examplebroken.invalid",
-		"type": "fm",
-		"website": "https://examplebroken.invalid"
-	},
-	{
-		"name": "Test FM (example.com no https)",
-		"url": "example.com",
-		"type": "fm",
-		"website": "example.com"
-	},
-	{
 		"name": "Хорошее радио",
 		"url": "https://hr.amgradio.ru/Horoshee",
 		"type": "independent",
@@ -286,29 +268,5 @@
 		"url": "https://hls-01-eldoradio.emgsound.ru/4/playlist.m3u8",
 		"type": "independent",
 		"website": "https://eldoradio.ru"
-	},
-	{
-		"name": "Test independent (example.com)",
-		"url": "https://example.com",
-		"type": "independent",
-		"website": "https://example.com"
-	},
-	{
-		"name": "Test independent (examplebroken.invalid)",
-		"url": "https://examplebroken.invalid",
-		"type": "independent",
-		"website": "https://examplebroken.invalid"
-	},
-	{
-		"name": "Test independent (example.com no https)",
-		"url": "example.com",
-		"type": "independent",
-		"website": "example.com"
-	},
-	{
-		"name": "Lofi girl stream (нарушение правила 4)",
-		"url": "https://www.youtube.com/live/rFZHOHl-L8A?si=YG5cLG7HPytl718F",
-		"type": "independent",
-		"website": "https://lofigirl.com"
 	}
 ]
