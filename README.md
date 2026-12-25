@@ -8,19 +8,30 @@
 
 Просто скопируйте одну из ссылок ниже и добавьте её в ваш медиаплеер по URL (в **AIMP** на ПК - клавиша `Ctrl+U`, в **VLC** - `Ctrl+N`, в **AIMP для Android** - *Управление плейлистами -> "+" -> Импортировать плейлист по ссылке*).
 
+Если ссылка `raw.githubusercontent.com` не открывается (частое явление у провайдеров РФ) - попробуйте ссылку `cdn.jsdelivr.net`, в крайнем случае - клонируйте репозиторий через `git clone` и используйте файлы плейлистов напрямую (не рекомендуется из-за отсутствия автообновлений, вам придётся через `git pull` это делать вручную).
+
 * **Все радиостанции** (`stations_all.m3u` - рекомендуется):
   ```text
   https://raw.githubusercontent.com/semandrr/internet-radio-ru/refs/heads/main/stations_all.m3u
+  ```
+  ```text
+  https://cdn.jsdelivr.net/gh/semandrr/internet-radio-ru@main/stations_all.m3u
   ```
 
 * **Только FM-радиостанции** (`stations_fm.m3u` - станции, имеющие от 3 FM-частот в разных городах):
   ```text
   https://raw.githubusercontent.com/semandrr/internet-radio-ru/refs/heads/main/stations_fm.m3u
   ```
+  ```text
+  https://cdn.jsdelivr.net/gh/semandrr/internet-radio-ru@main/stations_fm.m3u
+  ```
 
 * **Независимые и местные** (`stations_independent.m3u` - достаточно популярные интернет-станции от энтузиастов или имеющие менее чем 3 FM-частоты в разных городах):
   ```text
   https://raw.githubusercontent.com/semandrr/internet-radio-ru/refs/heads/main/stations_independent.m3u
+  ```
+  ```text
+  https://cdn.jsdelivr.net/gh/semandrr/internet-radio-ru@main/stations_independent.m3u
   ```
 
 Помимо импорта M3U-плейлиста в медиаплеер, список всех доступных радиостанций можно также посмотреть в файле [stations.md](stations.md), оформленный в виде Markdown-таблицы - как и плейлисты, он также обновляется каждые 3 часа.
