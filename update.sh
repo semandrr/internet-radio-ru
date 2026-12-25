@@ -80,7 +80,7 @@ index=0
 while IFS=$'\t' read -r name url station_type website ignore; do [[ -n "$name" ]] || continue
 	if [[ "$ignore" == true ]]; then
 		available=yes
-		printf 'Warning: check ignored, assuming operational: %s\n' "$name"
+		printf 'Warning - check ignored, assuming operational: %s\n' "$name"
 	else
 		if [[ ! -r "$tmp_dir/status.$index" ]]; then
 			printf 'Error: missing result for station: %s\n' "$name" >&2
