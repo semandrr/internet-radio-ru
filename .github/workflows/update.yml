@@ -39,3 +39,8 @@ jobs:
           git add -- stations_all.m3u stations_fm.m3u stations_independent.m3u stations.md stations_broken.md
           git commit -m "chore: update radio playlists"
           git push
+          curl https://purge.jsdelivr.net/gh/semandrr/internet-radio-ru@main/stations_all.m3u
+          sleep 3s
+          curl https://purge.jsdelivr.net/gh/semandrr/internet-radio-ru@main/stations_fm.m3u
+          sleep 3s
+          curl https://purge.jsdelivr.net/gh/semandrr/internet-radio-ru@main/stations_independent.m3u
