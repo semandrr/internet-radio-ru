@@ -268,5 +268,11 @@
 		"url": "https://hls-01-eldoradio.emgsound.ru/4/playlist.m3u8",
 		"type": "independent",
 		"website": "https://eldoradio.ru"
+	},
+	{
+		"name": "Радио Эрмитаж",
+		"url": "https://hermitage.hostingradio.ru/hermitage128.mp3",
+		"type": "independent",
+		"website": "https://hermitage.fm"
 	}
 ]
