@@ -32,8 +32,8 @@ fi
 tmp_dir="$(mktemp -d "$script_dir/.update.XXXXXX")"
 trap 'rm -rf -- "$tmp_dir"' EXIT
 
-jq -r '.[] | [.name, .url, .type, .website] | join("\t")' "$stations_file" > "$tmp_dir/stations.tsv"
-jq --join-output 'to_entries[] | .key, "\u0000", .value.name, "\u0000", .value.url, "\u0000", .value.type, "\u0000"' "$stations_file" > "$tmp_dir/stations.nul"
+jq -r '.[] | [.name, .url, .type, .website, (.ignore // false)] | join("\t")' "$stations_file" > "$tmp_dir/stations.tsv"
+jq --join-output 'to_entries[] | select(.value.ignore != true) | .key, "\u0000", .value.name, "\u0000", .value.url, "\u0000", .value.type, "\u0000"' "$stations_file" > "$tmp_dir/stations.nul"
 
 if [[ -s "$tmp_dir/stations.nul" ]]; then
     xargs -0 -n 4 -P "$update_jobs" bash -c '
@@ -77,12 +77,17 @@ cat > "$tmp_dir/stations_broken.md" << EOF
 |---|---|---|
 EOF
 index=0
-while IFS=$'\t' read -r name url station_type website; do [[ -n "$name" ]] || continue
-	if [[ ! -r "$tmp_dir/status.$index" ]]; then
-		printf 'Error: missing result for station: %s\n' "$name" >&2
-		exit 1
+while IFS=$'\t' read -r name url station_type website ignore; do [[ -n "$name" ]] || continue
+	if [[ "$ignore" == true ]]; then
+		available=yes
+		printf 'Warning: check ignored, assuming operational: %s\n' "$name"
+	else
+		if [[ ! -r "$tmp_dir/status.$index" ]]; then
+			printf 'Error: missing result for station: %s\n' "$name" >&2
+			exit 1
+		fi
+		read -r available error_type error_code < "$tmp_dir/status.$index"
 	fi
-	read -r available error_type error_code < "$tmp_dir/status.$index"
 	if [[ "$available" == yes ]]; then
 		printf '#EXTINF:-1,%s\n%s\n' "$name" "$url" >> "$tmp_dir/stations_all.m3u"
 		count_all=$((count_all + 1))
@@ -93,7 +98,9 @@ while IFS=$'\t' read -r name url station_type website; do [[ -n "$name" ]] || co
 			count_independent=$((count_independent + 1))
 			printf '#EXTINF:-1,%s\n%s\n' "$name" "$url" >> "$tmp_dir/stations_independent.m3u"
 		fi
-		printf 'Available: %s\n' "$name"
+		if [[ "$ignore" == false ]]; then
+			printf 'Available: %s\n' "$name"
+		fi
 		station_name=${name//\\/\\\\}
 		station_name=${station_name//|/\\|}
 		if [[ "$station_type" == "fm" ]]; then

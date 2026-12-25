@@ -147,103 +147,120 @@
 		"name": "Зайцев FM (Pop)",
 		"url": "https://abs.zaycev.fm/pop256k",
 		"type": "independent",
-		"website": "https://zaycev.fm"
+		"website": "https://zaycev.fm",
+		"ignore": true
 	},
 	{
 		"name": "Зайцев FM (Disco)",
 		"url": "https://abs.zaycev.fm/disco256k",
 		"type": "independent",
-		"website": "https://zaycev.fm"
+		"website": "https://zaycev.fm",
+		"ignore": true
 	},
 	{
 		"name": "Зайцев FM (Club)",
 		"url": "https://abs.zaycev.fm/club256k",
 		"type": "independent",
-		"website": "https://zaycev.fm"
+		"website": "https://zaycev.fm",
+		"ignore": true
 	},
 	{
 		"name": "Зайцев FM (NewRock)",
 		"url": "https://abs.zaycev.fm/rock256k",
 		"type": "independent",
-		"website": "https://zaycev.fm"
+		"website": "https://zaycev.fm",
+		"ignore": true
 	},
 	{
 		"name": "Зайцев FM (RnB)",
 		"url": "https://abs.zaycev.fm/rnb256k",
 		"type": "independent",
-		"website": "https://zaycev.fm"
+		"website": "https://zaycev.fm",
+		"ignore": true
 	},
 	{
 		"name": "Зайцев FM (Шансон)",
 		"url": "https://abs.zaycev.fm/shanson256k",
 		"type": "independent",
-		"website": "https://zaycev.fm"
+		"website": "https://zaycev.fm",
+		"ignore": true
 	},
 	{
 		"name": "Зайцев FM (Rus)",
 		"url": "https://abs.zaycev.fm/rus256k",
 		"type": "independent",
-		"website": "https://zaycev.fm"
+		"website": "https://zaycev.fm",
+		"ignore": true
 	},
 	{
 		"name": "Зайцев FM (Relax)",
 		"url": "https://abs.zaycev.fm/relax256k",
 		"type": "independent",
-		"website": "https://zaycev.fm"
+		"website": "https://zaycev.fm",
+		"ignore": true
 	},
 	{
 		"name": "Зайцев FM (Зайчата)",
 		"url": "https://abs.zaycev.fm/zaychata256k",
 		"type": "independent",
-		"website": "https://zaycev.fm"
+		"website": "https://zaycev.fm",
+		"ignore": true
 	},
 	{
 		"name": "Зайцев FM (K-Pop)",
 		"url": "https://abs.zaycev.fm/kpop256k",
 		"type": "independent",
-		"website": "https://zaycev.fm"
+		"website": "https://zaycev.fm",
+		"ignore": true
 	},
 	{
 		"name": "Зайцев FM (Rap)",
 		"url": "https://abs.zaycev.fm/rap256k",
 		"type": "independent",
-		"website": "https://zaycev.fm"
+		"website": "https://zaycev.fm",
+		"ignore": true
 	},
 	{
 		"name": "Зайцев FM (Metal)",
 		"url": "https://abs.zaycev.fm/metal256k",
 		"type": "independent",
-		"website": "https://zaycev.fm"
+		"website": "https://zaycev.fm",
+		"ignore": true
 	},
 	{
 		"name": "Зайцев FM (Bass)",
 		"url": "https://abs.zaycev.fm/bass256k",
 		"type": "independent",
-		"website": "https://zaycev.fm"
+		"website": "https://zaycev.fm",
+		"ignore": true
 	},
 	{
 		"name": "Зайцев FM (Love)",
 		"url": "https://abs.zaycev.fm/love256k",
 		"type": "independent",
-		"website": "https://zaycev.fm"
+		"website": "https://zaycev.fm",
+		"ignore": true
 	},
 	{
 		"name": "Зайцев FM (RuRock)",
 		"url": "https://abs.zaycev.fm/rurock256k",
 		"type": "independent",
-		"website": "https://zaycev.fm"
+		"website": "https://zaycev.fm",
+		"ignore": true
 	},
 	{
 		"name": "Зайцев FM (Folk)",
 		"url": "https://abs.zaycev.fm/folk256k",
 		"type": "independent",
-		"website": "https://zaycev.fm"
+		"website": "https://zaycev.fm",
+		"ignore": true
 	},
 	{
 		"name": "Зайцев FM (Classic)",
 		"url": "https://abs.zaycev.fm/classic256k",
 		"type": "independent",
-		"website": "https://zaycev.fm"
+		"website": "https://zaycev.fm",
+		"ignore": true
 	},
 	{
 		"name": "РадиоКанск",
