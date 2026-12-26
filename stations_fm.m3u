@@ -1,4 +1,5 @@
 #EXTM3U
+#PLAYLIST:internet-radio-ru (FM)
 #EXTINF:-1,Радио России
 https://icecast-vgtrk.cdnvideo.ru/rrzonam_mp3_128kbps
 #EXTINF:-1,Вести FM
