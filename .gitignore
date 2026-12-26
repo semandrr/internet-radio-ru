@@ -1,1 +1,5 @@
+# update.sh
 .update*
+
+# vim
+[._]*.s[a-v][a-z]
