@@ -7,4 +7,3 @@
 
 | Радиостанция | Сайт | Ошибка |
 |---|---|---|
-| Радио России | https://smotrim.ru/radiorus | 200 OK, but got a regular web-page |
