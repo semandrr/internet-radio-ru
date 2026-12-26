@@ -104,9 +104,9 @@ while IFS=$'\t' read -r name url station_type website ignore; do [[ -n "$name" ]
 		station_name=${name//\\/\\\\}
 		station_name=${station_name//|/\\|}
 		if [[ "$station_type" == "fm" ]]; then
-			printf '| %s | %s | %s | %s |\n' "$count_all" "$station_name" "FM" "$website" >> "$tmp_dir/station_rows.md"
+			printf '| %s | %s | %s | %s | %s |\n' "$count_all" "$station_name" "FM" "$url" "$website" >> "$tmp_dir/station_rows.md"
 		else
-			printf '| %s | %s | %s | %s |\n' "$count_all" "$station_name" "Независимая/местная" "$website" >> "$tmp_dir/station_rows.md"
+			printf '| %s | %s | %s | %s | %s |\n' "$count_all" "$station_name" "Независимая/местная" "$url" "$website" >> "$tmp_dir/station_rows.md"
 		fi
 	else
 		count_broken=$((count_broken + 1))
@@ -135,8 +135,8 @@ cat > "$tmp_dir/stations.md" << EOF
 
 Найдено [неработающих](stations_broken.md): **$count_broken**
 
-| № | Радиостанция | Тип | Сайт |
-|---|---|---|---|
+| № | Радиостанция | Тип | Ссылка на поток | Сайт |
+|---|---|---|---|---|
 EOF
 cat "$tmp_dir/station_rows.md" >> "$tmp_dir/stations.md"
 mv -- "$tmp_dir/stations_fm.m3u" "$script_dir/stations_fm.m3u"
