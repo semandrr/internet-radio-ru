@@ -165,6 +165,20 @@
 		"ignore": true
 	},
 	{
+		"name": "Зайцев FM (Новый Год)",
+		"url": "https://abs.zaycev.fm/newyear256k",
+		"type": "independent",
+		"website": "https://zaycev.fm",
+		"ignore": true
+	},
+	{
+		"name": "Зайцев FM (Rus-Pop)",
+		"url": "https://abs.zaycev.fm/ruspop256k",
+		"type": "independent",
+		"website": "https://zaycev.fm",
+		"ignore": true
+	},
+	{
 		"name": "Зайцев FM (NewRock)",
 		"url": "https://abs.zaycev.fm/rock256k",
 		"type": "independent",
