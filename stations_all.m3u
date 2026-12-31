@@ -34,6 +34,8 @@ https://hls-01-gpm.hostingradio.ru/avtoradio7/128/playlist.m3u8
 https://hls-01-gpm.hostingradio.ru/detifm495/128/playlist.m3u8
 #EXTINF:-1,Юмор FM
 https://hls-01-gpm.hostingradio.ru/humorfm7/128/playlist.m3u8
+#EXTINF:-1,Comedy Radio
+https://hls-01-gpm.hostingradio.ru/comedyradio495/playlist.m3u8
 #EXTINF:-1,Радио Шансон
 https://hls-01-chanson.hostingradio.ru/chanson/112/playlist.m3u8
 #EXTINF:-1,Радио 7 на семи холмах
@@ -46,6 +48,10 @@ http://microit.n340.com:9000/VgMv0WV17ZVx1uuo_12_love_64_reg_44
 https://hls-01-radiorecord.hostingradio.ru/record/playlist.m3u8
 #EXTINF:-1,Милицейская Волна
 https://radiomv.hostingradio.ru:80/radiomv128.mp3
+#EXTINF:-1,Радио Monte Carlo
+https://hls-01-montecarlo.hostingradio.ru/montecarlo/playlist.m3u8
+#EXTINF:-1,Радио Maximum
+https://hls-01-maximum.hostingradio.ru/maximum/playlist.m3u8
 #EXTINF:-1,Хорошее радио
 https://hr.amgradio.ru/Horoshee
 #EXTINF:-1,Зайцев FM (Pop)
