@@ -16,15 +16,6 @@ body:
     validations:
       required: true
 
-  - type: input
-    id: stream_url
-    attributes:
-      label: Ссылка (или ссылки) для удаления
-      description: Укажите точные URL из файлов плейлистов или `stations.md`, которые необходимо удалить.
-      placeholder: https://example.com
-    validations:
-      required: true
-
   - type: textarea
     id: proof
     attributes:

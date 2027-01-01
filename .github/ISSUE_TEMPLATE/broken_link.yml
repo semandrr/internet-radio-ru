@@ -17,15 +17,6 @@ body:
     validations:
       required: true
 
-  - type: input
-    id: broken_url
-    attributes:
-      label: Неработающая ссылка
-      description: Скопируйте проблемную ссылку из плейлиста.
-      placeholder: https://example.com
-    validations:
-      required: true
-
   - type: dropdown
     id: issue_type
     attributes:
