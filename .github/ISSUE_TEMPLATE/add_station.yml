@@ -1,0 +1,63 @@
+name: 📻 Добавить новую радиостанцию
+description: Предложить добавление новой радиостанции
+title: "[Добавить]: "
+labels: ["new station"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Перед созданием заявки убедитесь, что станция соответствует всем правилам репозитория.
+
+  - type: input
+    id: station_name
+    attributes:
+      label: Название радиостанции
+      placeholder: Например, Европа Плюс
+    validations:
+      required: true
+
+  - type: input
+    id: stream_url
+    attributes:
+      label: Прямая ссылка на аудиопоток
+      description: Должна вести напрямую на поток (MP3, AAC, M3U8), а не на сайт или плеер.
+      placeholder: https://example.com
+    validations:
+      required: true
+
+  - type: dropdown
+    id: station_type
+    attributes:
+      label: Тип радиостанции
+      description: Выберите `fm`, если у станции есть 3 и более FM-частоты в разных городах России.
+      options:
+        - fm (от 3 FM-частот)
+        - independent (менее 3 FM-частот или чисто онлайн)
+    validations:
+      required: true
+
+  - type: input
+    id: website
+    attributes:
+      label: Официальный сайт
+      description: Ссылка на сайт, где можно проверить FM-частоты и популярность станции.
+      placeholder: https://example.com
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: rules_check
+    attributes:
+      label: Проверка на соответствие правилам (все пункты обязательны)
+      description: Без соблюдения хотя бы одного пункта заявка будет отклонена.
+      options:
+        - label: Ссылка на поток работает стабильно (проверено прослушиванием минимум 1 минуту).
+          required: true
+        - label: Я правильно определил тип станции (`fm` при наличии 3+ частот, иначе `independent`).
+          required: true
+        - label: Это не станция-однодневка, у неё есть сайт и постоянная аудитория.
+          required: true
+        - label: Ссылка обеспечивает максимальное доступное качество (не YouTube, VK, Twitch и т.п.).
+          required: true
+        - label: Если у станции есть FM-эфир, я предлагаю только главный поток (без субканалов и жанровых подборок).
+          required: true
