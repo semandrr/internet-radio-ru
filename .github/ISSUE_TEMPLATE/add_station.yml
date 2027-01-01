@@ -40,7 +40,7 @@ body:
     id: website
     attributes:
       label: Официальный сайт
-      description: Ссылка на сайт, где можно проверить FM-частоты и популярность станции.
+      description: Ссылка на официальный сайт радиостанции, где можно проверить FM-частоты и популярность станции.
       placeholder: https://example.com
     validations:
       required: true
