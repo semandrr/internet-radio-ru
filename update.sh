@@ -59,9 +59,6 @@ fi
 printf '#EXTM3U\n' > "$tmp_dir/stations_fm.m3u"
 printf '#EXTM3U\n' > "$tmp_dir/stations_independent.m3u"
 printf '#EXTM3U\n' > "$tmp_dir/stations_all.m3u"
-printf '#PLAYLIST:internet-radio-ru (All)\n' >> "$tmp_dir/stations_all.m3u"
-printf '#PLAYLIST:internet-radio-ru (FM)\n' >> "$tmp_dir/stations_fm.m3u"
-printf '#PLAYLIST:internet-radio-ru (Independent)\n' >> "$tmp_dir/stations_independent.m3u"
 
 count_all=0
 count_fm=0
