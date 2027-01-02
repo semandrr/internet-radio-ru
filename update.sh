@@ -41,7 +41,7 @@ if [[ -s "$tmp_dir/stations.nul" ]]; then
     timeout=$2
     index=$3
     url=$5
-    if result=$(curl -L -s -o /dev/null -A "AIMP/4.40" -H "Icy-MetaData: 1" --connect-timeout 5 --max-time "$timeout" --write-out "%{http_code} %{size_download} %{content_type}" -- "$url" 2>/dev/null); then
+    if result=$(curl -L -s -o /dev/null -A "AIMP/5.40" -H "Icy-MetaData: 1" --connect-timeout 5 --max-time "$timeout" --write-out "%{http_code} %{size_download} %{content_type}" -- "$url" 2>/dev/null); then
 	    curl_status=0
     else
 	    curl_status=$?
