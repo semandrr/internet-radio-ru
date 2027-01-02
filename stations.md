@@ -4,13 +4,13 @@
 
 На момент последнего обновления доступно:
 
-* Всего: **51**
+* Всего: **50**
 
 * FM: **26**
 
-* Независимых: **25**
+* Независимых: **24**
 
-Найдено [неработающих](stations_broken.md): **0**
+Найдено [неработающих](stations_broken.md): **1**
 
 | № | Радиостанция | Тип | Ссылка на поток | Сайт |
 |---|---|---|---|---|
@@ -50,18 +50,17 @@
 | 34 | Зайцев FM (RnB) | Независимая/местная | https://abs.zaycev.fm/rnb256k | https://zaycev.fm |
 | 35 | Зайцев FM (Шансон) | Независимая/местная | https://abs.zaycev.fm/shanson256k | https://zaycev.fm |
 | 36 | Зайцев FM (Rus) | Независимая/местная | https://abs.zaycev.fm/rus256k | https://zaycev.fm |
-| 37 | Зайцев FM (Relax) | Независимая/местная | https://abs.zaycev.fm/relax256k | https://zaycev.fm |
-| 38 | Зайцев FM (Зайчата) | Независимая/местная | https://abs.zaycev.fm/zaychata256k | https://zaycev.fm |
-| 39 | Зайцев FM (K-Pop) | Независимая/местная | https://abs.zaycev.fm/kpop256k | https://zaycev.fm |
-| 40 | Зайцев FM (Rap) | Независимая/местная | https://abs.zaycev.fm/rap256k | https://zaycev.fm |
-| 41 | Зайцев FM (Metal) | Независимая/местная | https://abs.zaycev.fm/metal256k | https://zaycev.fm |
-| 42 | Зайцев FM (Bass) | Независимая/местная | https://abs.zaycev.fm/bass256k | https://zaycev.fm |
-| 43 | Зайцев FM (Love) | Независимая/местная | https://abs.zaycev.fm/love256k | https://zaycev.fm |
-| 44 | Зайцев FM (RuRock) | Независимая/местная | https://abs.zaycev.fm/rurock256k | https://zaycev.fm |
-| 45 | Зайцев FM (Folk) | Независимая/местная | https://abs.zaycev.fm/folk256k | https://zaycev.fm |
-| 46 | Зайцев FM (Classic) | Независимая/местная | https://abs.zaycev.fm/classic256k | https://zaycev.fm |
-| 47 | РадиоКанск | Независимая/местная | https://azura-cast.radiokansk.ru/public/radiokansk/playlist.m3u | https://radiokansk.ru |
-| 48 | Красноярск - Главный | Независимая/местная | https://streamer01.1028.fm:8443/arstream | https://1028.fm |
-| 49 | Радио 99.1 FM | Независимая/местная | https://online.99-1.ru/hls/live.m3u8 | https://99-1.ru |
-| 50 | Эльдорадио | Независимая/местная | https://hls-01-eldoradio.emgsound.ru/4/playlist.m3u8 | https://eldoradio.ru |
-| 51 | Радио Эрмитаж | Независимая/местная | https://hermitage.hostingradio.ru/hermitage128.mp3 | https://hermitage.fm |
+| 37 | Зайцев FM (Зайчата) | Независимая/местная | https://abs.zaycev.fm/zaychata256k | https://zaycev.fm |
+| 38 | Зайцев FM (K-Pop) | Независимая/местная | https://abs.zaycev.fm/kpop256k | https://zaycev.fm |
+| 39 | Зайцев FM (Rap) | Независимая/местная | https://abs.zaycev.fm/rap256k | https://zaycev.fm |
+| 40 | Зайцев FM (Metal) | Независимая/местная | https://abs.zaycev.fm/metal256k | https://zaycev.fm |
+| 41 | Зайцев FM (Bass) | Независимая/местная | https://abs.zaycev.fm/bass256k | https://zaycev.fm |
+| 42 | Зайцев FM (Love) | Независимая/местная | https://abs.zaycev.fm/love256k | https://zaycev.fm |
+| 43 | Зайцев FM (RuRock) | Независимая/местная | https://abs.zaycev.fm/rurock256k | https://zaycev.fm |
+| 44 | Зайцев FM (Folk) | Независимая/местная | https://abs.zaycev.fm/folk256k | https://zaycev.fm |
+| 45 | Зайцев FM (Classic) | Независимая/местная | https://abs.zaycev.fm/classic256k | https://zaycev.fm |
+| 46 | РадиоКанск | Независимая/местная | https://azura-cast.radiokansk.ru/public/radiokansk/playlist.m3u | https://radiokansk.ru |
+| 47 | Красноярск - Главный | Независимая/местная | https://streamer01.1028.fm:8443/arstream | https://1028.fm |
+| 48 | Радио 99.1 FM | Независимая/местная | https://online.99-1.ru/hls/live.m3u8 | https://99-1.ru |
+| 49 | Эльдорадио | Независимая/местная | https://hls-01-eldoradio.emgsound.ru/4/playlist.m3u8 | https://eldoradio.ru |
+| 50 | Радио Эрмитаж | Независимая/местная | https://hermitage.hostingradio.ru/hermitage128.mp3 | https://hermitage.fm |
